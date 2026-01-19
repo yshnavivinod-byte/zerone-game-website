@@ -1,0 +1,7 @@
+{
+  "name": "ZERONE 7.0 - Campus Scavenger Hunt",
+  "description": "An interactive scavenger hunt web application for IEEE CE KGR's ZERONE 7.0 event, featuring real-time leaderboards, admin clue management, and team submission tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
